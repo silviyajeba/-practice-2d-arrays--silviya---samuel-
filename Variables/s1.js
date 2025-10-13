@@ -1,0 +1,13 @@
+const readline = require('readline-sync');
+let name = readline.question("What is your name? ");
+console.log("Hi " + name + "!");
+let question1= readline.question("Is string a primitive data type? ");
+let question2= readline.question("What are the two types of conversion? ");
+let question3= readline.question("Name three keyword that is used to declare variable? ");
+let question4= readline.question("what is a value? ");
+let question5= readline.questionInt("Enter a number? ");
+console.log(question1);
+console.log(question2);
+console.log(question3);
+console.log(question4);
+console.log(question5);
